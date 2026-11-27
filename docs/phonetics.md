@@ -12,3 +12,5 @@ Input: a word, phrase or pronunciation anchor; output: ranked candidate words/ph
 Examples: light/fight (exact), light/life (assonance/slant), light/ride/time/shine (shared EYE nucleus, different codas), high note/light show (phrase-level vowel anchors). Dialect matters.
 
 Acceptance: inspect a small fixture locally, verify provenance and variant handling; benchmark lookup on a typical phone before optimizing. No automatic CI. Related: #4–#8.
+
+Integration: phonetics provides ranked candidates and typed vowel/phoneme anchor sequences to cadence and training through the contracts in architecture.md. Do not infer rhythmic placement or actual vocal stress from the dictionary alone. See cadence-trainer.md (#22) and beat-slot-pacing.md (#21). Keep lookup independent from audio transport.

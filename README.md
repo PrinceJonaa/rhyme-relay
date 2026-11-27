@@ -27,7 +27,11 @@ Visit http://localhost:8000. No account, package installation, API keys or build
 - [Architecture](docs/architecture.md) | [Training model](docs/training.md) | [Phonetic engine specification](docs/phonetics.md)
 - [Session guide](docs/session-guide.md) | [Privacy](docs/privacy.md) | [Contributing](CONTRIBUTING.md)
 
-Current source: a standalone HTML/CSS/JavaScript prototype. Future architecture is provisional, not implemented. Start with #1–#5; prioritize real cypher feedback over speculative infrastructure.
+Current source: a standalone HTML/CSS/JavaScript prototype. The revised modular architecture is the approved target, not yet implemented. Start with #17, #23, #18, #2 and #1; phonetic indexing #4–#5 can proceed alongside transport work.
+
+- [Audio reuse research ledger](docs/research/audio-reuse.md) | [Beat-slot pacing](docs/beat-slot-pacing.md) | [Cadence Trainer](docs/cadence-trainer.md) | [Decision log](docs/decisions.md)
+
+Planned upgrades include imported instrumentals, tap tempo, metronome, looping, beat-aware prompts, and a dedicated variable-density accent-anchored cadence drill.
 
 ## Cost policy
 
